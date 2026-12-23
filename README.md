@@ -1,5 +1,5 @@
 # 💫 About Me:
-👩‍💻 I’m a 2nd year B.Tech CSE student specializing in AI & Data Science, with strong skills in Python, Java, C++, R, DSA, and OOPs. I also work with HTML, JavaScript, SQL, Tableau, Git, DevOps basics, and Statistics. 🚀 Passionate about learning new technologies and applying them to real-world problem solving.
+👩‍💻 I’m a third year B.Tech CSE student specializing in AI & Data Science, with strong skills in Python, Java, C++, R, DSA, and OOPs. I also work with HTML, JavaScript, SQL, Tableau, Git, DevOps basics, and Statistics. 🚀 Passionate about learning new technologies and applying them to real-world problem solving.
 
 
 ## 🌐 Socials:
